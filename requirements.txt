@@ -1,0 +1,8 @@
+torch>=2.3
+transformers>=4.40,<6
+sentencepiece>=0.1.99
+numpy>=1.24
+pandas>=2.0
+tqdm>=4.65
+ipython>=8
+ipykernel>=6
